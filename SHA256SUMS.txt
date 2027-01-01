@@ -1,0 +1,2 @@
+15178abc92215769508c1d97026daa20ea850fffd5b24bcb41a647ecd487fd76  Crisis-Bridge-Android-beta22.apk
+da4975eb18d2134508a8aace4369e15391f717d7bcf2624689c08d28900ef458  Crisis-Bridge-Android-beta22-source.zip
